@@ -1,5 +1,5 @@
 
-FROM FROM python:invalid-version
+FROM python:3.12-slim
 
 WORKDIR /app
 
